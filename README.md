@@ -103,14 +103,13 @@ Meus repositórios incluem projetos e estudos relacionados a:
     style="padding-right: 10px;" 
     src="https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white" 
 />
-/>
 <img 
     align="left" 
     alt="git" 
     title="Git"
     width="75px" 
     style="padding-right: 10px;" 
-    src="https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white" 
+    src="https://github.com/GIT" 
 />
 <br/>
 <br/>
