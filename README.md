@@ -55,12 +55,6 @@ Meus repositórios incluem projetos e estudos relacionados a:
 
 ---
 
-### 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vit%C3%B3ria-souza-37771b2a3/)
-
----
-
 *Tecnologia, dados e aprendizado contínuo como ferramentas para transformar problemas em soluções.*
 
 ---
@@ -116,7 +110,7 @@ Meus repositórios incluem projetos e estudos relacionados a:
     title="Git"
     width="75px" 
     style="padding-right: 10px;" 
-    src="https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white](https://github.com/GIT)" 
+    src="https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white" 
 />
 <br/>
 <br/>
