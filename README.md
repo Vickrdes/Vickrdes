@@ -109,7 +109,7 @@ Meus repositórios incluem projetos e estudos relacionados a:
     title="Git"
     width="75px" 
     style="padding-right: 10px;" 
-    src="https://github.com/GIT" 
+    src="https://avatars.githubusercontent.com/u/18133?s=280&v=4" 
 />
 <br/>
 <br/>
